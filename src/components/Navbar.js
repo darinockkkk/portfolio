@@ -16,7 +16,6 @@ export default function Navbar() {
   const navItems = [
     { name: "Home", id: "hero" },
     { name: "Why Me", id: "differentiators" },
-    { name: "Experience", id: "experience" },
     { name: "Projects", id: "projects" },
     { name: "Skills", id: "skills" },
     { name: "About", id: "about" },

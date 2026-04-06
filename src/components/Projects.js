@@ -71,7 +71,7 @@ export default function Projects() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
-            Featured Projects
+            Projects & Collaborations
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-pink-500 to-lime-500 mx-auto rounded-full mt-4 mb-4" />
           

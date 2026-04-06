@@ -224,7 +224,7 @@ const ChatWidget = forwardRef((props, ref) => {
                   value={inputValue}
                   onChange={(e) => setInputValue(e.target.value)}
                   onKeyPress={handleKeyPress}
-                  placeholder="Ask about Daryna's experience..."
+                  placeholder="Ask about experience, projects, skills, or contact..."
                   className="flex-1 px-4 py-2 bg-zinc-800 border border-zinc-700 rounded-xl text-zinc-100 placeholder-zinc-500 focus:border-pink-500 focus:outline-none focus:ring-2 focus:ring-pink-500/20 transition-all"
                   disabled={isLoading}
                 />

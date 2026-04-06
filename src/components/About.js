@@ -48,7 +48,7 @@ export default function About() {
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            I bridge design, business, and technology to build products that feel thoughtful—not just functional.
+            I bridge design, business, and technology to build products that feel thoughtful — not just functional.
           </motion.p>
         </motion.div>
 

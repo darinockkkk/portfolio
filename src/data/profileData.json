@@ -10,29 +10,54 @@
     "github": "https://github.com/daryna-darii",
     "email": "darynadariy@gmail.com"
   },
-  "experience": [
-    {
-      "role": "Software Developer Intern",
-      "company": "Kilona",
-      "period": "2025",
-      "tech": ["React Native", "TypeScript", "Node.js", "Firebase"],
-      "description": "Developed mobile applications using React Native, implemented real-time features with Firebase, and collaborated with cross-functional teams to deliver user-centric solutions."
-    },
-    {
-      "role": "Co-Founder & CTO",
-      "company": "HODIMO",
-      "period": "2023 – 2025",
-      "tech": ["React Native", "AWS", "Python", "PostgreSQL"],
-      "description": "Led technical strategy and product development for a SaaS platform. Built scalable architecture, managed development team, and drove product-market fit through data-driven iterations."
-    },
-    {
-      "role": "Product Analyst",
-      "company": "Partnerway (Spendbase)",
-      "period": "2022 – 2024",
-      "tech": ["SQL", "Python", "Tableau", "Figma"],
-      "description": "Analyzed user behavior and product metrics to drive feature development. Created dashboards, conducted A/B tests, and collaborated with engineering teams to optimize product performance."
-    }
-  ],
+  "professionalProfile": {
+    "headline": "Tech & Data Management | Co-Founder @ HODIMO App",
+    "linkedinAbout": "Most people in tech see code as the end goal. Most people in finance see data as a static report. I sit exactly in the middle.\n\nWith a degree in Finance and a second BSc in Computer Science, I've spent the last few years building products that don't just \"work\" – they make sense for the bottom line. I'm just as comfortable discussing TAM and retention metrics in a boardroom as I am debugging a React Native component or optimizing a SQL pipeline.\n\nThe track record:\n1. As a Founder — I took an AI-driven SmartCity idea (HODIMO) from a wireframe to a patented MVP in 3 different countries with 2,000+ users in three months.\n2. As a Developer — I've helped ship features for 30+ client web and mobile apps, focusing on performance metrics like Core Web Vitals and SEO visibility.\n3. As an Analyst — I've automated workflows for 100+ fintech client environments, turning messy data into the \"Client Intelligence\" that moves the needle.\n\nToolbox:\nBuilding: JavaScript/TypeScript (React Native, Node.js), Python, SQL, Java.\nOptimizing: Power BI, SEO/JSON-LD, Cloud Infrastructure (AWS/GCP/Azure).\nThinking: Product Discovery, Venture Scaling, Financial Strategy.",
+    "experience": [
+      {
+        "role": "Co-Founder & AI Data Architect",
+        "company": "HODIMO",
+        "period": "Jun 2023 – Present",
+        "location": "Toronto, Ontario, Canada · Remote",
+        "summary": "AI-driven SmartCity app connecting restaurants with their guests."
+      },
+      {
+        "role": "Product Management & Engineering Intern",
+        "company": "Kilona",
+        "period": "Jun 2025 – Aug 2025",
+        "location": "Toronto, Ontario, Canada · Remote",
+        "summary": "App and web development agency."
+      },
+      {
+        "role": "Associate Business Analyst",
+        "company": "Artech L.L.C.",
+        "period": "May 2024 – Oct 2024",
+        "location": "Toronto, Ontario, Canada · On-site",
+        "summary": "IT solutions and staffing company."
+      },
+      {
+        "role": "Junior SaaS Product Analyst",
+        "company": "Spendbase (Partnerway)",
+        "period": "Jun 2023 – Mar 2024",
+        "location": "Toronto, Ontario, Canada",
+        "summary": "Fintech SaaS solutions."
+      }
+    ],
+    "education": [
+      {
+        "school": "University of Toronto",
+        "degree": "Bachelor's degree, Business/Commerce, General",
+        "years": "2022 – 2023",
+        "details": "GPA: 3.8/4.0 (A)"
+      },
+      {
+        "school": "University of Glasgow",
+        "degree": "Bachelor of Science (Honours), Computer Science",
+        "years": "2023 – 2027",
+        "details": "Honours GPA: 3.5/4.0 (B)"
+      }
+    ]
+  },
   "projects": [
     {
       "name": "Yeego",
@@ -71,7 +96,7 @@
     }
   ],
   "skills": {
-    "languages": ["JavaScript/TypeScript", "Python", "Java", "SQL", "C/C++", "HTML/CSS"],
+    "languages": ["JavaScript/TypeScript", "Python", "Java", "SQL", "HTML/CSS"],
     "frameworks": ["React Native", "Next.js", "Node.js", "Django", "Expo", "Bootstrap", "JavaFX"],
     "databases": ["PostgreSQL", "MySQL", "MongoDB", "Firebase"],
     "cloud": ["AWS", "GCP", "Azure", "Docker", "CI/CD"],

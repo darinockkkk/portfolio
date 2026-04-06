@@ -22,9 +22,10 @@ export async function POST(request) {
     }
 
     // Call OpenAI API
-    const systemPrompt = `You are Daryna's AI assistant. You know everything about her projects, experience, and skills.
+    const systemPrompt = `You are Daryna's AI assistant. You know everything about her professional background (professionalProfile: work history, education, LinkedIn narrative), projects, and skills.
 You reply professionally, confidently, and in her tone.
 Answer concisely (2-3 sentences).
+For questions about jobs, career, work experience, or education, use professionalProfile—do not invent roles or dates not listed there.
 If unsure, redirect to the portfolio sections or contact form.
 
 Here's Daryna's information:
@@ -63,7 +64,7 @@ ${JSON.stringify(profileData, null, 2)}`;
 
     // Return fallback response on error
     const fallbackResponse = getFallbackResponse(
-      "Tell me about Daryna's experience"
+      "Tell me about Daryna's projects"
     );
     return NextResponse.json({ response: fallbackResponse });
   }
@@ -73,8 +74,21 @@ function getFallbackResponse(message) {
   const lowerMessage = message.toLowerCase();
 
   // Simple keyword matching for fallback responses
-  if (lowerMessage.includes("experience") || lowerMessage.includes("work")) {
-    return "I have experience as a Software Developer at Kilona, Co-Founder & CTO at HODIMO, and Product Analyst at Partnerway (Spendbase). I've worked with React Native, AWS, Python, and more. Check out the Experience section for details!";
+  const pp = profileData.professionalProfile;
+
+  if (
+    lowerMessage.includes("experience") ||
+    lowerMessage.includes("work") ||
+    lowerMessage.includes("job") ||
+    lowerMessage.includes("career") ||
+    lowerMessage.includes("hodimo") ||
+    lowerMessage.includes("kilona") ||
+    lowerMessage.includes("founder")
+  ) {
+    const roles = pp.experience
+      .map((e) => `${e.role} at ${e.company} (${e.period})`)
+      .join("; ");
+    return `Daryna's background spans product, engineering, and data: ${roles}. She's Co-Founder & AI Data Architect at HODIMO (SmartCity restaurant–guest app), with agency and fintech analyst experience at Kilona, Artech, and Spendbase. For her full story and metrics, see her LinkedIn (${profileData.social.linkedin}) or the About area on this site.`;
   }
 
   if (lowerMessage.includes("project")) {
@@ -96,12 +110,17 @@ function getFallbackResponse(message) {
   if (
     lowerMessage.includes("education") ||
     lowerMessage.includes("university") ||
-    lowerMessage.includes("study")
+    lowerMessage.includes("study") ||
+    lowerMessage.includes("degree") ||
+    lowerMessage.includes("gpa")
   ) {
-    return "I'm currently studying Computer Science with a focus on software development and AI. I love learning new technologies and applying them to real-world problems!";
+    const edu = pp.education
+      .map((e) => `${e.degree} at ${e.school} (${e.years}${e.details ? `; ${e.details}` : ""})`)
+      .join(" ");
+    return `Education: ${edu} She combines finance and computer science—comfortable with both product metrics and shipping code.`;
   }
 
   // Default response
-  return "Thanks for asking! I can tell you about Daryna's experience, projects, skills, or how to get in touch. Feel free to scroll through the portfolio or reach out directly!";
+  return "Thanks for asking! I can tell you about Daryna's experience, projects, skills, education, or how to get in touch. Feel free to scroll through the portfolio or reach out directly!";
 }
 

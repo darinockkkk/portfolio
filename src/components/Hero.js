@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Download, Mail } from "lucide-react";
+import { ArrowRight, Mail } from "lucide-react";
 import { useState, useEffect } from "react";
 import profileData from "@/data/profileData.json";
 import AIAvatar from "./AIAvatar";
@@ -170,14 +170,6 @@ export default function Hero({ onOpenChat }) {
               >
                 View Projects
                 <ArrowRight className="group-hover:translate-x-1 transition-transform" size={18} />
-              </button>
-
-              <button
-                onClick={() => window.open("/CV-Daryna-Darii-2025.pdf", "_blank")}
-                className="flex items-center justify-center gap-2 px-8 py-4 bg-zinc-800/80 backdrop-blur-sm text-white rounded-full font-semibold hover:bg-zinc-700 transition-all duration-300 hover:scale-105 border border-zinc-700 hover:border-zinc-600 w-full sm:w-auto"
-              >
-                <Download size={18} />
-                Resume
               </button>
             </motion.div>
 
